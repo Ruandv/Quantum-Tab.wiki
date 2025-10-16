@@ -12,4 +12,5 @@ Welcome to the Quantum Tab widgets documentation. This wiki contains detailed in
 - [SprintNumber](sprintnumber)
 - [WebsiteCounter](websitecounter)
 - [Time Zone Reference](time-zone-reference)
+
 For detailed configuration options, see the individual widget pages.
