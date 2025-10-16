@@ -4,7 +4,7 @@ Welcome to the Quantum Tab widgets documentation. This wiki contains detailed in
 
 ## Available Widgets
 
-- [📖 How Documentation Works](📖-how-documentation-works)
+- [How Documentation Works](how-documentation-works)
 - [🛠️ Creating Wiki Pages](🛠️-creating-wiki-pages)
 - [📚 Widget Documentation Content](📚-widget-documentation-content)
 - [Available Widgets](available-widgets)
