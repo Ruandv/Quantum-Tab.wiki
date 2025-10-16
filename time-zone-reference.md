@@ -11,7 +11,7 @@ The Live Clock widget supports all IANA time zone identifiers. Below is a table 
 
 ---
 
-### Americas
+#### Americas
 
 | Region | Time Zone ID | Common Name | UTC Offset |
 | :----- | :----------- | :---------- | :--------- |
@@ -27,7 +27,7 @@ The Live Clock widget supports all IANA time zone identifiers. Below is a table 
 
 ---
 
-### Europe
+#### Europe
 
 | Region | Time Zone ID | Common Name | UTC Offset |
 | :----- | :----------- | :---------- | :--------- |
@@ -42,7 +42,7 @@ The Live Clock widget supports all IANA time zone identifiers. Below is a table 
 
 ---
 
-### Asia & Oceania
+#### Asia & Oceania
 
 | Region | Time Zone ID | Common Name | UTC Offset |
 | :----- | :----------- | :---------- | :--------- |
@@ -59,7 +59,7 @@ The Live Clock widget supports all IANA time zone identifiers. Below is a table 
 
 ---
 
-### Africa
+#### Africa
 
 | Region | Time Zone ID | Common Name | UTC Offset |
 | :----- | :----------- | :---------- | :--------- |
@@ -67,3 +67,5 @@ The Live Clock widget supports all IANA time zone identifiers. Below is a table 
 | **Johannesburg** | `Africa/Johannesburg` | SAST | UTC+2 |
 | **Lagos** | `Africa/Lagos` | WAT | UTC+1 |
 | **Nairobi** | `Africa/Nairobi` | EAT | UTC+3 |
+
+---
