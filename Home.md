@@ -5,6 +5,7 @@ Welcome to the Quantum Tab widgets documentation. This wiki contains detailed in
 ## Available Widgets
 
 - [BackgroundManager](backgroundmanager)
+- [GitCommentWatcher](gitcommentwatcher)
 - [GitHubWidget](githubwidget)
 - [LiveClock](liveclock)
 - [LocaleWidget](localewidget)
