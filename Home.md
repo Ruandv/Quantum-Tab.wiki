@@ -9,6 +9,7 @@ Welcome to the Quantum Tab widgets documentation. This wiki contains detailed in
 - [GitHubWidget](githubwidget)
 - [LiveClock](liveclock)
 - [LocaleWidget](localewidget)
+- [QuarterIndicator](quarterindicator)
 - [QuickActionButtons](quickactionbuttons)
 - [SprintNumber](sprintnumber)
 - [WebsiteCounter](websitecounter)
