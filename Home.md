@@ -5,13 +5,19 @@ Welcome to the Quantum Tab widgets documentation. This wiki contains detailed in
 ## Available Widgets
 
 - [BackgroundManager](backgroundmanager)
-- [GitCommentWatcher](gitcommentwatcher)
-- [GitHubWidget](githubwidget)
+- [GitHubGuru](githubguru)
 - [LiveClock](liveclock)
 - [LocaleWidget](localewidget)
+- [ModalDialog](modaldialog)
 - [QuarterIndicator](quarterindicator)
 - [QuickActionButtons](quickactionbuttons)
+- [SettingsWidget](settingswidget)
 - [SprintNumber](sprintnumber)
-- [Time Zone Reference](time-zone-reference)
+- [Step 1: Access GitHub Settings](step-1:-access-github-settings)
+- [Step 2: Navigate to Developer Settings](step-2:-navigate-to-developer-settings)
+- [Step 3: Create a Personal Access Token](step-3:-create-a-personal-access-token)
+- [Step 4: Configure Token Permissions](step-4:-configure-token-permissions)
+- [Step 5: Copy and Save Your Token](step-5:-copy-and-save-your-token)
+- [Security Best Practices](security-best-practices)
 
 For detailed configuration options, see the individual widget pages.
