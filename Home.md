@@ -6,6 +6,7 @@ Welcome to the Quantum Tab widgets documentation. This wiki contains detailed in
 
 - [BackgroundManager](background-manager)
 - [GitHubGuru](git-hub-guru)
+- [AzureAdoBoard](azure-ado-board)
 - [LiveClock](live-clock)
 - [LocaleWidget](locale-widget)
 - [ModalDialog](modal-dialog)
